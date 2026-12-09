@@ -28,4 +28,4 @@ Tem 4 páginas ligadas por um menu de navegação:
 - contacto.html
 - css/estilo.css
 - js/script.js
-- img/# Projetopdwfinal
+- img/

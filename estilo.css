@@ -1,0 +1,387 @@
+/* CONFIGURAÇÃO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #FFF9F2;
+    color: #493A38;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #702D3B;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: white;
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #F3DDE1;
+}
+
+.logo {
+    width: 180px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #702D3B;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #B76E79;
+}
+
+/* DESTAQUE INICIAL */
+
+.destaque {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 35px;
+    padding: 65px 8%;
+    background: #F3DDE1;
+}
+
+.texto-destaque h1 {
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.subtitulo {
+    color: #B76E79;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.texto-destaque p {
+    margin-bottom: 20px;
+}
+
+.imagem-destaque {
+    min-height: 420px;
+    background-image: url("logo.jpg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+}
+
+/* BOTÕES */
+
+.botao {
+    display: inline-block;
+    background: #702D3B;
+    color: white;
+    padding: 13px 24px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background: #B76E79;
+    transform: translateY(-2px);
+}
+
+/* CATEGORIAS */
+
+.categorias {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.categorias h2 {
+    margin-bottom: 10px;
+}
+
+.grade {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.categoria img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 8px;
+}
+
+.categoria h3 {
+    margin-top: 12px;
+}
+
+/* FRASE */
+
+.frase {
+    text-align: center;
+    padding: 55px 20px;
+    background: #F3DDE1;
+}
+
+.frase h2 {
+    font-size: 32px;
+}
+
+/* SOBRE NÓS */
+
+.sobre {
+    padding: 65px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.sobre h1 {
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.sobre img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.sobre p {
+    margin-bottom: 15px;
+}
+
+/* VALORES */
+
+.valores {
+    padding: 50px 8%;
+    text-align: center;
+}
+
+.cartao {
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+.cartao h3 {
+    margin-bottom: 12px;
+}
+
+/* CABEÇALHO DAS PÁGINAS */
+
+.cabecalho-pagina {
+    text-align: center;
+    padding: 50px 20px;
+    background: #F3DDE1;
+}
+
+.cabecalho-pagina h1 {
+    font-size: 38px;
+}
+
+/* PRODUTOS */
+
+.produtos {
+    padding: 55px 8%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.produto img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.produto h3 {
+    margin-top: 15px;
+}
+
+.produto p {
+    margin: 8px 0;
+}
+
+.preco {
+    color: #B76E79;
+    font-weight: bold;
+}
+
+.produto .botao {
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* TABELA */
+
+.tabela {
+    padding: 30px 8% 60px;
+}
+
+.tabela h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #F3DDE1;
+    text-align: left;
+}
+
+th {
+    background: #702D3B;
+    color: white;
+}
+
+/* CONTACTOS */
+
+.contacto {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 40px;
+    padding: 55px 8%;
+}
+
+.informacoes {
+    background: #F3DDE1;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.informacoes h2 {
+    margin-bottom: 20px;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px #00000010;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border: 1px solid #D9B7BC;
+    border-radius: 5px;
+    font-family: Arial;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #B76E79;
+}
+
+form button {
+    margin-top: 20px;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #702D3B;
+    color: white;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .destaque,
+    .sobre,
+    .contacto {
+        grid-template-columns: 1fr;
+    }
+
+    .texto-destaque h1 {
+        font-size: 34px;
+    }
+
+    .grade,
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-destaque {
+        min-height: 300px;
+    }
+
+    .sobre img {
+        height: 300px;
+    }
+
+    .tabela {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 500px;
+    }
+}
+
+.marca {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 800;
+}
